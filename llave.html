@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#08222c">
+<title>La segunda llave · Correo del Polo Norte</title>
+<link rel="icon" href="sello.svg" type="image/svg+xml">
+<link rel="preload" href="fraunces.woff" as="font" type="font/woff" crossorigin>
+<style>
+@font-face{font-family:Fraunces;src:url(fraunces.woff);font-weight:700;font-display:swap}
+@font-face{font-family:DM;src:url(dm-sans.woff);font-weight:700;font-display:swap}
+@font-face{font-family:Firma;src:url(caveat.woff);font-weight:700;font-display:swap}
+:root{color-scheme:dark;--gold:#ffdd9b;--paper:#fffaeb}
+*{box-sizing:border-box}
+body{margin:0;color:var(--paper);min-height:100svh;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 65%,#24594c 0%,#0c3840 42%,#061d2a 90%);font:700 1rem DM,Arial,sans-serif;text-align:center;position:relative;isolation:isolate;overflow-x:hidden}
+.sky{z-index:-1;position:absolute;inset:0;overflow:hidden;pointer-events:none}
+#snow,.forest{width:100%;position:absolute;bottom:0;left:0}
+#snow{height:100%}.forest{height:clamp(120px,26vh,320px)}
+
+[hidden]{display:none!important}
+main{width:min(89%,32rem);padding:clamp(18px,4svh,44px) 0 max(18px,env(safe-area-inset-bottom));margin:auto;--space:clamp(17px,3svh,27px)}
+.post{display:flex;justify-content:center;align-items:center;gap:12px;color:var(--gold);text-transform:uppercase;letter-spacing:.2em;font-size:clamp(.66rem,3vw,.8rem);line-height:1.6}
+.post::after,.post::before{content:'';height:1px;flex:1 1 1rem;max-width:4rem;background:linear-gradient(90deg,transparent,#ca9a51)}
+.post::after{transform:rotate(180deg)}
+.seal{width:clamp(43px,7svh,69px);height:auto;display:block;margin:0 auto 7px}
+h1{font:700 clamp(1.75rem,7.9vw,2.7rem)/1.06 Fraunces,Georgia,serif;margin:9px 0 0;letter-spacing:-.031em;text-wrap:balance;text-shadow:0 2px 5px #07101d55;outline:none}
+.steps{display:flex;align-items:center;justify-content:center;margin:clamp(10px,2.3svh,20px) 0 var(--space);gap:9px;color:#dfbc80}
+.steps i{display:block;width:clamp(30px,8vw,46px);height:1px;background:repeating-linear-gradient(90deg,currentColor 0 3px,transparent 3px 6px)}
+.steps svg{width:clamp(23px,7vw,31px);height:auto;stroke:#b6c7b4;fill:#244747;stroke-linejoin:round;stroke-width:4px}
+.steps svg.next{stroke:#ffe3a5;filter:drop-shadow(0 0 5px #f9d68563)}
+.steps svg.ok{fill:#f7bd43;stroke:#ffe9ad;animation:pop .5s ease-out}
+section{animation:enter .38s ease-in-out}
+.frame{border:2px solid #f5ce88;outline:1px solid #c89454cc;outline-offset:4px;display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:13px;box-shadow:0 16px 34px #01151a82;object-fit:cover;background:#0a2227}
+p{margin:0}
+.question,.pista{margin:var(--space) auto 0;text-wrap:balance;max-width:26rem;font-size:clamp(1.13rem,4.8vw,1.37rem);line-height:1.3}
+.sub{font-size:clamp(1rem,4.2vw,1.13rem);line-height:1.38;text-wrap:balance}
+.buttons{display:flex;gap:clamp(12px,4.5vw,21px);justify-content:center;margin:var(--space) 0 4px}
+button{cursor:pointer;font:inherit;touch-action:manipulation;color:inherit;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;transition:transform .15s}
+button:focus-visible{outline:3px solid #ffffff;outline-offset:5px}
+button:disabled{cursor:default}
+.buttons button{background:linear-gradient(#c23c3e,#9f1d34);color:#fff9e8;border:2px solid #f8d697;border-radius:15px;display:grid;place-content:center;width:clamp(66px,21vw,95px);height:clamp(55px,9svh,73px);font:700 clamp(1.8rem,7vw,2.22rem)/1 Fraunces,Georgia,serif;box-shadow:inset 0 0 0 3px #ae2c33,inset 0 0 0 4px #efc57266,0 4px 0 #6d1728,0 8px 14px #051c23ad}
+.buttons button.good{background:#167653;box-shadow:inset 0 0 0 3px #137351,inset 0 0 0 4px #efc57266,0 4px 0 #133e32}
+button:active:not(:disabled){transform:scale(.94)}
+#status{font-size:1rem;color:var(--gold);margin:14px auto 0;min-height:2.64em;line-height:1.32;text-wrap:balance}
+#status:empty::before{content:'✦';display:inline-block;font-size:1.12rem;opacity:.75}
+#pairs{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(9px,3.1vw,17px);width:min(100%,25rem,56svh);margin:var(--space) auto 0}
+.card{position:relative;display:grid;place-items:center;aspect-ratio:4/5;background:repeating-linear-gradient(40deg,transparent 0 10px,#edcc8021 10px 11px),repeating-linear-gradient(-40deg,transparent 0 10px,#edcc8021 10px 11px),linear-gradient(#b53440,#81132a);border:2px solid #ffdc9b;border-radius:12px;box-shadow:inset 0 0 0 4px #982238,inset 0 0 0 5px #ddb26b,0 4px 0 #6d1728,0 6px 9px #03141d52;padding:0}
+.card img{width:58%}
+.card.show{background:#fffaeb;box-shadow:inset 0 0 0 4px #fffaeb,inset 0 0 0 5px #d4ac6b,0 4px 0 #b58943;animation:flip .21s ease-out}
+.card svg{width:72%}
+.card.matched{background:#def9e9;border-color:#89e6b7;box-shadow:inset 0 0 0 4px #def9e9,inset 0 0 0 5px #269675,0 4px 0 #138369}
+.card.matched:after{content:'✓';position:absolute;right:6%;top:4%;color:#0d6747;font:700 1.15rem Arial,sans-serif}
+.order{display:flex;justify-content:center;gap:clamp(9px,3.9vw,19px);margin:var(--space) auto 0}
+.slot{background:#fff8e8;color:#173d39;border:2px solid #e6c487;border-radius:12px;width:clamp(75px,24vw,110px);padding:10px 0;box-shadow:0 5px #b58b52,0 12px 18px #0817184f}
+.slot svg{width:69%;margin:auto;display:block}
+.slot span{display:block;font-size:clamp(.82rem,3.3vw,.94rem)}
+.slot output{display:block;font:700 1.93rem/1.04 Fraunces,serif;width:66%;margin:8px auto 0;padding-top:7px;border-top:1px dashed #c89853;color:#ae2c33;min-height:1.25em}
+.slot output:empty:before{content:'?';color:#977342}
+.edits{display:flex;justify-content:center;gap:1.6rem;margin-top:12px}
+.edits button{background:none;border:none;min-height:44px;color:var(--gold);padding:8px 4px;text-underline-offset:4px;text-decoration:underline}
+.edits button:disabled{opacity:.62;text-decoration:none}
+.pista strong{display:block;color:#ffdf92;font:700 clamp(1.55rem,6.45vw,1.95rem)/1.13 Fraunces,Georgia,serif;margin:12px 0}
+.firma{margin-top:var(--space);font:700 clamp(1.9rem,8vw,2.4rem)/1.13 Firma,cursive;color:var(--gold)}
+@keyframes enter{from{opacity:.15;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@keyframes flip{from{transform:scaleX(.23)}to{transform:scaleX(1)}}
+@keyframes pop{0%{transform:scale(.6) rotate(-12deg)}60%{transform:scale(1.4) rotate(10deg)}100%{transform:scale(1)}}
+@media(hover:hover){button:enabled:hover{filter:brightness(1.1);transform:translateY(-2px)}}
+@media(max-height:720px){main{padding:14px 0 5px;--space:16px}.seal{width:37px}.steps{margin:10px 0 15px}h1{font-size:clamp(1.6rem,7.4vw,2.35rem)}#status{margin-top:12px}.edits{margin-top:7px}.slot{padding:7px 0}}
+@media(max-height:550px){.seal{display:none}.frame{max-width:52svh;margin:auto}.steps{margin:8px auto}.card{aspect-ratio:1/1}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<link rel="stylesheet" href="juegos.css">
+</head>
+<body>
+<div class="sky" aria-hidden="true"><svg id="snow" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg class="forest" viewBox="0 0 1440 240" preserveAspectRatio="none">
+<defs><path id="pino" d="M0 0l-13 34 6-3-15 26 9-4-18 34 14-5-27 44 17-6-28 49 25-6-33 51h126l-33-51 25 6-28-49 17 6-27-44 14 5-18-34 9 4-15-26 6 3Z"/></defs>
+<g fill="#0c3135"><path d="M0 150Q244 81 599 185T1440 100V240H0Z"/><use href="#pino" transform="translate(190 44) scale(.62)"/><use href="#pino" transform="translate(277 73) scale(.44)"/><use href="#pino" transform="translate(420 119) scale(.32)"/><use href="#pino" transform="translate(1290 49) scale(.69)"/><use href="#pino" transform="translate(1224 105) scale(.55)"/><use href="#pino" transform="translate(1077 142) scale(.33)"/></g>
+<g fill="#08232b"><path d="M0 165Q195 139 407 195T836 200T1440 135V240H0Z"/><use href="#pino" transform="translate(28 0)"/><use href="#pino" transform="translate(125 36) scale(.8)"/><use href="#pino" transform="translate(245 108) scale(.58)"/><use href="#pino" transform="translate(307 130) scale(.42)"/><use href="#pino" transform="translate(1170 86) scale(.53)"/><use href="#pino" transform="translate(1327 36) scale(.76)"/><use href="#pino" transform="translate(1420 0)"/></g>
+</svg></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="estrella" viewBox="0 0 100 100">
+<path d="M50 7L63 35L94 39L71 61L77 92L50 77L23 92L29 61L6 39L37 35Z" fill="#2bb7ad" stroke="#15564c" stroke-width="4" stroke-linejoin="round"/>
+<path d="M50 19L50 63L18 42L41 40Z" fill="#83e0ce"/><path d="M50 63L84 43L66 60L71 84L50 72Z" fill="#108e87"/>
+</symbol>
+<symbol id="regalo" viewBox="0 0 100 100">
+<path d="M50 31C48 11 72 1 79 13C87 28 59 31 50 31C52 11 28 1 21 13C13 28 41 31 50 31Z" fill="none" stroke="#b87a21" stroke-width="8"/>
+<path d="M50 31C48 11 72 1 79 13C87 28 59 31 50 31C52 11 28 1 21 13C13 28 41 31 50 31Z" fill="none" stroke="#ffcf64" stroke-width="4"/>
+<rect x="15" y="37" width="70" height="53" rx="4" fill="#b62839" stroke="#791c2c" stroke-width="4"/>
+<rect x="9" y="30" width="82" height="20" rx="3" fill="#e64345" stroke="#791c2c" stroke-width="4"/>
+<path fill="#ffd275" d="M41 32H59V88H41Z"/><path fill="#cc8b3b" d="M41 48H59V53H41Z"/>
+</symbol>
+<symbol id="llave" viewBox="0 0 100 100">
+<g transform="rotate(-41 50 50)" stroke-linejoin="round">
+<path d="M34 43H96V67H86V56H79V66H69V56H34Z" fill="#f3bc4e" stroke="#80511d" stroke-width="4"/>
+<path d="M44 48H92" stroke="#ffeb9f" stroke-width="4"/>
+<path d="M34 35C14 14 -4 44 14 50C-4 56 14 86 34 65C55 74 62 57 49 50C62 43 55 26 34 35Z" stroke="#80511d" fill="#ffcf64" stroke-width="4"/>
+<circle cx="29" cy="50" r="10" stroke="#a05725" stroke-width="3" fill="#c72540"/><circle cx="26" cy="46" r="3" fill="#fff8de"/>
+</g></symbol>
+<symbol id="corazon" viewBox="0 0 100 100">
+<path d="M50 90 13 52C-11 19 27 -4 50 23C73 -4 111 19 87 52Z" stroke="#941f34" stroke-width="4" fill="#ed4054" stroke-linejoin="round"/><path d="M18 37Q21 20 36 25" fill="none" stroke="#ffa798" stroke-width="6" stroke-linecap="round"/><path d="M49 83 80 51 53 69Z" fill="#c42242"/>
+</symbol>
+<symbol id="pino3d" viewBox="0 0 100 100">
+<path d="M50 5 80 40H68L86 64H74L93 80H60V93H40V80H7L26 64H14L32 40H20Z" stroke="#855423" fill="#ffc54a" stroke-width="4" stroke-linejoin="round"/><path d="M50 15V76H20L38 60H24L43 36H31Z" fill="#ffdf80"/>
+</symbol>
+<symbol id="copo" viewBox="0 0 100 100"><g stroke="#26628c" stroke-width="6" stroke-linecap="round" fill="none"><path id="eje" d="M50 7V93M35 17 50 30 65 17M35 83 50 70 65 83"/><use href="#eje" transform="rotate(60 50 50)"/><use href="#eje" transform="rotate(120 50 50)"/></g></symbol>
+<symbol id="medalla" viewBox="0 0 100 100"><path d="M50 6L63 35L94 39L71 61L77 92L50 77L23 92L29 61L6 39L37 35Z"/></symbol>
+</defs></svg>
+<main>
+<header>
+<img class="seal" src="sello.svg" width="60" height="60" alt="">
+<div class="post">Correo del Polo Norte</div>
+<div id="progress">Prueba 1 de 9</div>
+<h1 tabindex="-1" id="heading">El robo del taller</h1>
+<div class="steps" role="img" aria-label="0 de 3 estrellas">
+<svg class="next" viewBox="0 0 100 100"><use href="#medalla"/></svg><i></i>
+<svg viewBox="0 0 100 100"><use href="#medalla"/></svg><i></i>
+<svg viewBox="0 0 100 100"><use href="#medalla"/></svg>
+</div>
+</header>
+<section id="first" aria-label="Primera prueba">
+<img class="frame" src="robo.jpg" alt="El mapache junto a la impresora 3D. A la izquierda hay un robot naranjo y otro turquesa." width="960" height="540">
+<p class="question">¿Cuántos robots ayudaron al mapache a llevarse mi impresora?</p>
+<div class="buttons"><button>1</button><button>2</button><button>3</button></div>
+<noscript>Activa JavaScript para jugar y descubrir la pista.</noscript>
+</section>
+<section id="foto" hidden aria-label="Segunda prueba">
+<p class="sub">¡La foto del pasillo se mezcló! Toca dos piezas para intercambiarlas y arma la foto.</p>
+<div id="tiles" class="frame"></div>
+<button class="small" id="look">Ver foto completa</button>
+<img class="frame ref" src="pasillo.jpg" alt="La foto armada del mapache que se lleva las impresoras." hidden>
+</section>
+<section id="carga" hidden aria-label="Tercera prueba">
+<p class="sub">Mira la salida. Toca las figuras en el orden en que pasan las impresoras.</p>
+<video class="frame" src="salida.mp4" poster="salida.jpg" muted playsinline controls preload="none" aria-label="Las impresoras al pasar por la salida"></video>
+<div class="three" id="figures"></div>
+<button class="small" id="watchHelp">Ver pista</button>
+</section>
+<section id="second" hidden aria-label="Cuarta prueba">
+<p class="sub">Da vuelta dos cartas por turno hasta encontrar las tres parejas.</p>
+<div id="pairs"></div>
+</section>
+<section id="bobinas" hidden aria-label="Quinta prueba">
+<p class="sub">Toca un rollo de filamento y luego la figura del mismo color.</p>
+<div class="three" id="coils"></div>
+<div class="three" id="prints"></div>
+</section>
+<section id="luces" hidden aria-label="Sexta prueba">
+<p class="sub">Fíjate en qué orden se encienden las luces. Después, repítelo tú.</p>
+<div class="three" id="lamps"></div>
+<div id="slots" aria-hidden="true"></div>
+<button class="action" id="replay">Encender las luces</button>
+<button class="small" id="seeLights" hidden>Ver pista</button>
+</section>
+<section id="ruta" hidden aria-label="Séptima prueba">
+<p class="sub">Lleva la energía del rayo a la estrella. Toca los cables para girarlos.</p>
+<div id="circuit"></div>
+<button class="small" id="cableHelp">Dame una pista</button>
+</section>
+<section id="tuercas" hidden aria-label="Octava prueba">
+<p class="sub">¡Más tornillos! Sácalos del 1 al 6. Toca dos veces cada uno para soltarlo.</p>
+<div id="panel"></div>
+</section>
+<section id="third" hidden aria-label="Novena prueba">
+<p class="sub">Busca los números en tu carta de papel. Tócalos en el orden de estos dibujos.</p>
+<div class="order"></div>
+<div class="buttons"><button>3</button><button>6</button><button>8</button></div>
+<div class="edits"><button id="erase" disabled>Borrar</button><button id="hint">Dame una pista</button></div>
+</section>
+<section id="end" hidden aria-label="Pista de la segunda llave">
+<img class="frame" src="resultado.jpg" width="860" height="484" alt="La llave dorada que cayó en el taller.">
+<p class="pista">¡Brrr! Aquí hace frío como en el Polo Norte.<strong>Busca la segunda llave en el refri, donde guardan la leche.</strong>¡Usa esa llave para abrir la caja chica!</p>
+<p class="firma">El Viejito Pascuero</p>
+</section>
+<p id="status" role="status" aria-live="polite" aria-atomic="true"></p>
+</main>
+<script src="juegos.js"></script>
+</body>
+</html>

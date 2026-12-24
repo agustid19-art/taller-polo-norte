@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#08222c">
+<meta name="description" content="Cuatro vistas del taller, la bodega y el pasillo del Polo Norte.">
+<title>Las cámaras del taller · Correo del Polo Norte</title>
+<link rel="icon" href="sello.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Fraunces;src:url(fraunces.woff);font-weight:700;font-display:swap}
+@font-face{font-family:DM;src:url(dm-sans.woff);font-weight:700;font-display:swap}
+@font-face{font-family:Firma;src:url(caveat.woff);font-weight:700;font-display:swap}
+:root{color-scheme:dark;--gold:#ffdd9b;--paper:#fffaeb}
+*{box-sizing:border-box}
+body{margin:0;color:var(--paper);min-height:100svh;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 65%,#24594c 0%,#0c3840 42%,#061d2a 90%);font:700 1rem DM,Arial,sans-serif;text-align:center;position:relative;isolation:isolate;overflow-x:hidden}
+.sky{z-index:-1;position:absolute;inset:0;overflow:hidden;pointer-events:none}
+#snow,.forest{width:100%;position:absolute;bottom:0;left:0}
+#snow{height:100%}.forest{height:clamp(120px,26vh,320px)}
+main{width:min(92%,54rem,109svh);padding:clamp(1.1rem,3vh,2.8rem) 0 1.8rem}
+.emblem{display:flex;align-items:center;justify-content:center;gap:1rem;color:var(--gold);margin-bottom:.5rem}
+.emblem:before,.emblem:after{content:'';width:4.3rem;height:1px;background:linear-gradient(90deg,transparent,#c79e58)}
+.emblem:after{transform:rotate(180deg)}
+.emblem img{width:clamp(52px,8svh,80px);height:auto}
+.kicker{letter-spacing:.21em;font-size:.875rem;color:var(--gold);text-transform:uppercase;margin:0;line-height:1.4}
+h1{font:700 clamp(1.7rem,min(7.6vw,6vh),3.65rem)/1.08 Fraunces,Georgia,serif;margin:.6rem 0 clamp(1.2rem,3.1vh,2rem);letter-spacing:-.035em;text-wrap:balance}
+figure{margin:0}
+.player{position:relative;background:#030f13;border:2px solid #ffe1a2;outline:1px solid #d7ac60a6;outline-offset:4px;border-radius:13px;box-shadow:0 16px 46px #021118a6,0 0 34px #e0ab4a23;overflow:hidden;aspect-ratio:16/9}
+video{display:block;width:100%;height:100%;aspect-ratio:16/9;object-fit:contain}
+#start{position:absolute;inset:0;border:0;display:grid;place-content:center;place-items:center;gap:.9rem;width:100%;font:inherit;color:white;cursor:pointer;background:linear-gradient(#010b0f08 0%,#020d1252 53%,#010b0f97 100%);padding:0}
+#start[hidden]{display:none}
+#start span{border-radius:50%;width:clamp(55px,10vw,84px);aspect-ratio:1;background:#af2739;display:grid;place-items:center;box-shadow:0 5px 24px #16060d9c,inset 0 0 0 4px #ad2832,inset 0 0 0 5px #eeba76;border:2px solid var(--gold);transition:transform .23s}
+#start svg{width:39%;margin-left:6%}
+#start:hover span,#start:focus-visible span{transform:scale(1.08)}
+#start strong{font-size:clamp(1rem,3vw,1.25rem);letter-spacing:.012em;text-shadow:0 2px 5px #100}
+#start:focus-visible{outline:3px solid white;outline-offset:-4px}
+figcaption{display:flex;align-items:center;justify-content:space-between;column-gap:.4rem;color:#f2e7cf;margin:.98rem .2rem 0;font-size:.88rem;font-variant-numeric:tabular-nums}
+#note{font:700 clamp(1.36rem,3vh,1.73rem)/1.16 Firma,cursive;margin:clamp(1.35rem,3.5vh,2.45rem) auto 0;max-width:34rem;color:var(--paper);text-wrap:balance}
+#signature{font:700 clamp(1.5rem,3vh,1.85rem)/1.1 Firma,cursive;margin:.45rem 0 0;color:var(--gold)}
+#help{margin:1rem 0}a{color:var(--gold);text-underline-offset:4px}
+@media(max-height:530px) and (orientation:landscape){main{width:min(92vw,150svh);padding:.55rem 0}.emblem,h1,.kicker,#signature,#note:not(.solved){display:none}.player{max-height:85svh}figcaption{margin-top:.55rem}#note.solved{margin-top:.7rem;font-size:1.2rem}}
+@media(max-width:360px){figcaption{font-size:.79rem}.kicker{font-size:.8rem}}
+</style>
+<link rel="stylesheet" href="camaras.css">
+</head>
+<body>
+<div class="sky" aria-hidden="true"><svg id="snow" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg class="forest" viewBox="0 0 1440 240" preserveAspectRatio="none">
+<defs><path id="pino" d="M0 0l-13 34 6-3-15 26 9-4-18 34 14-5-27 44 17-6-28 49 25-6-33 51h126l-33-51 25 6-28-49 17 6-27-44 14 5-18-34 9 4-15-26 6 3Z"/></defs>
+<g fill="#0c3135"><path d="M0 150Q244 81 599 185T1440 100V240H0Z"/><use href="#pino" transform="translate(190 44) scale(.62)"/><use href="#pino" transform="translate(277 73) scale(.44)"/><use href="#pino" transform="translate(420 119) scale(.32)"/><use href="#pino" transform="translate(1290 49) scale(.69)"/><use href="#pino" transform="translate(1224 105) scale(.55)"/><use href="#pino" transform="translate(1077 142) scale(.33)"/></g>
+<g fill="#08232b"><path d="M0 165Q195 139 407 195T836 200T1440 135V240H0Z"/><use href="#pino" transform="translate(28 0)"/><use href="#pino" transform="translate(125 36) scale(.8)"/><use href="#pino" transform="translate(245 108) scale(.58)"/><use href="#pino" transform="translate(307 130) scale(.42)"/><use href="#pino" transform="translate(1170 86) scale(.53)"/><use href="#pino" transform="translate(1327 36) scale(.76)"/><use href="#pino" transform="translate(1420 0)"/></g>
+</svg></div>
+<main>
+<header>
+<div class="emblem"><img width="52" height="52" src="sello.svg" alt=""><p class="kicker">Correo del Polo Norte</p></div>
+<h1>Las cámaras del taller</h1>
+</header>
+<figure>
+<div class="player">
+<video controls playsinline preload="metadata" poster="taller.jpg" src="taller.mp4" aria-label="Grabación de la cámara · Taller"></video>
+<video id="reel" hidden controls playsinline preload="none" controlslist="nodownload nofullscreen noremoteplayback" disablepictureinpicture disableremoteplayback src="camaras.mp4" aria-label="Grabación de la cámara · Bodega"></video>
+<button type="button" id="start" hidden><span><svg viewBox="0 0 30 32" aria-hidden="true"><path d="M4 1 Q2 0 2 3V29Q2 32 5 31L28 18Q31 16 28 14Z" fill="currentColor"/></svg></span><strong>Ver la grabación</strong></button>
+</div>
+<figcaption><span id="where" aria-live="polite">Taller · 21 s</span><span id="when">23 dic 2026 · 23:47:16</span>
+<button type="button" id="expand" aria-label="Ampliar las cámaras" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" fill="none" d="M3 9V4H9M15 4H21V9M21 15V20H15M9 20H3V15"/></svg></button></figcaption>
+</figure>
+<div id="camlist" role="group" aria-label="Elige una cámara">
+<button type="button" class="camera" aria-pressed="true"><img src="taller-mini.jpg" width="370" alt=""><span>Taller</span></button>
+<button type="button" class="camera" aria-pressed="false"><img src="bodega-mini.jpg" width="370" alt=""><span>Bodega</span></button>
+<button type="button" class="camera" aria-pressed="false"><img src="pasillo-mini.jpg" width="370" alt=""><span>Pasillo</span></button>
+<button type="button" class="camera" aria-pressed="false"><img src="salida-mini.jpg" width="370" alt=""><span>Salida</span></button>
+</div>
+<p id="help" hidden><a href="taller.mp4">Abrir la grabación directamente</a></p>
+<noscript><p><a href="taller.mp4">Taller</a> · <a href="bodega.mp4">Bodega</a> · <a href="pasillo.mp4">Pasillo</a> · <a href="salida.mp4">Salida</a></p></noscript>
+<p id="note" aria-live="polite">Mira qué cae al suelo y sigue al mapache por las otras cámaras.</p>
+<p id="signature">El Viejito Pascuero</p>
+</main>
+<script src="camaras.js"></script>
+<script>
+const sky=document.querySelector('#snow');
+let seed=28;
+function r(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}
+for(let i=0;i<154;i++){
+ const s=document.createElementNS('http://www.w3.org/2000/svg',i%11?'circle':'path');
+ const x=r()*100,y=r()*95;
+ if(i%11){s.setAttribute('r',String(.48+1.1*r()));s.setAttribute('cx',x+'%');s.setAttribute('cy',y+'%')}
+ else{s.setAttribute('d','M0 -6L1 -1 4 0 1 1 0 6 -1 1 -4 0 -1 -1Z');s.style.transform='translate('+x+'%,'+y+'%)'}
+ s.setAttribute('fill',i%11?'#e5f7ff':'#ffe4a5');s.style.opacity=String(.16+r()*.66);sky.append(s)
+}
+</script>
+</body>
+</html>
