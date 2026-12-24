@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#08222c">
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+<title>La última sorpresa · Correo del Polo Norte</title>
+<link rel="icon" href="sello.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Fraunces;src:url(fraunces.woff);font-weight:700;font-display:swap}
+@font-face{font-family:DM;src:url(dm-sans.woff);font-weight:700;font-display:swap}
+@font-face{font-family:Firma;src:url(caveat.woff);font-weight:700;font-display:swap}
+:root{color-scheme:dark;--gold:#ffdd9b;--paper:#fffaeb}
+*{box-sizing:border-box}
+body{margin:0;color:var(--paper);min-height:100svh;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 65%,#24594c 0%,#0c3840 42%,#061d2a 90%);font:700 1rem DM,Arial,sans-serif;text-align:center;position:relative;isolation:isolate;overflow-x:hidden}
+.sky{z-index:-1;position:absolute;inset:0;overflow:hidden;pointer-events:none}
+#snow,.forest{width:100%;position:absolute;bottom:0;left:0}
+#snow{height:100%}.forest{height:clamp(120px,26vh,320px)}
+.sello{height:auto}
+:root{--vino:#ad2836;--pino:#104941;--tinta:#173d38;--oro:#ffdc92;--hoja:#fffae9;--linea:#cea15a}
+body{min-height:100vh;min-height:100svh}
+[hidden]{display:none!important}
+main{width:min(90%,28rem);margin:auto;padding:max(20px,env(safe-area-inset-top)) 0 max(22px,env(safe-area-inset-bottom))}
+.correo{color:var(--oro);font-size:clamp(.67rem,3vw,.78rem);letter-spacing:.2em;text-transform:uppercase;display:flex;gap:13px;align-items:center;justify-content:center}
+.correo::before,.correo::after{content:'';height:1px;background:linear-gradient(90deg,transparent,#dca75e);flex:1;max-width:68px}
+.correo::after{transform:rotate(180deg)}
+.sello{width:clamp(42px,7svh,60px);display:block;margin:0 auto 8px}
+h1,h2{font:700 clamp(1.92rem,8.25vw,2.9rem)/1.09 Fraunces,Georgia,serif;letter-spacing:-.027em;text-wrap:balance;margin:0;outline:0}
+p{margin:0;text-wrap:balance;line-height:1.4}
+.hero{position:relative;isolation:isolate;display:grid;place-items:center;margin:clamp(8px,2.1svh,22px) auto 12px}
+.hero:before{content:"";position:absolute;inset:-20% 0;z-index:-1;background:radial-gradient(ellipse closest-side,#fabc481f 0%,#8cffca0a 65%,transparent)}
+.hero svg{width:min(75%,32svh,266px);height:auto;overflow:visible}
+#tapa{transform-origin:49px 33px;animation:impaciente 5s ease-in-out infinite}
+#brillos path{animation:brillo 2.7s ease-in-out infinite}
+#brillos path:nth-child(2n){animation-delay:1.25s}
+#invitacion,.instruccion{font-size:clamp(1rem,4.4vw,1.14rem);margin:13px auto 0;max-width:23rem}
+.elegir,form{width:min(94%,21rem);margin:clamp(22px,4.3svh,32px) auto 0}
+button,input{font:inherit;color:inherit;touch-action:manipulation}
+button{cursor:pointer;min-height:48px;border:0;background:none}
+.accion{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:56px;color:var(--hoja);background:linear-gradient(#c83643,#a41e32);border-radius:13px;border:2px solid #ffda89;box-shadow:0 4px #651526,0 8px 14px #021a2859,inset 0 0 0 3px #a4213155;padding:10px 13px;font-size:1.12rem;transition:transform .14s}
+.accion svg{width:26px;height:26px}
+.secundaria{margin-top:16px;background:#0b3736;border-color:#e1bf79;box-shadow:0 4px #031f27;color:var(--oro)}
+.volver{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-size:1rem;margin:14px auto 0;color:#ffe6b2;padding-inline:16px}
+.volver:before{content:"";border:solid currentColor;border-width:0 0 2px 2px;width:7px;height:7px;transform:rotate(45deg)}
+.accion:active{transform:translateY(3px)}
+button:focus-visible,input:focus-visible{outline:3px solid white;outline-offset:4px}
+@media(hover:hover){button:hover{filter:brightness(1.12)}}
+#clave,#carta{margin-top:clamp(24px,5svh,44px)}
+.estrellas{margin:0 0 14px;color:var(--oro);display:flex;justify-content:center;gap:12px}
+.estrellas svg{width:24px}
+.estrellas svg:nth-child(2){transform:translateY(-6px) scale(1.2)}
+label{display:block;color:var(--oro);font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;margin:0 0 11px}
+input{width:100%;min-width:0;font:700 clamp(1.95rem,9vw,2.4rem)/1.25 DM,Arial,sans-serif;letter-spacing:.18em;font-variant-numeric:tabular-nums;background:var(--hoja);border:2px solid #e4b95e;border-radius:12px;text-align:center;padding:10px .15em 10px .33em;color:#123c3c;box-shadow:inset 0 0 0 4px var(--hoja),inset 0 0 0 5px #d3b680}
+input::placeholder{color:#a78a5a;letter-spacing:.15em}
+input[aria-invalid=true]{border-color:#ff867a}
+#aviso{font-size:.97rem;color:#ffe2a4;line-height:1.27}
+#aviso:not(:empty){margin:14px auto 0}
+form .accion{margin-top:20px}
+.papel{position:relative;padding:clamp(22px,5.6vw,31px) clamp(22px,6.6vw,32px);background:var(--hoja);color:var(--tinta);border-radius:6px;box-shadow:0 12px 34px #01202870,inset 0 0 0 5px var(--hoja),inset 0 0 0 7px var(--pino),inset 0 0 0 10px var(--hoja),inset 0 0 0 11px #c1944f}
+.papel:before,.papel:after{content:"✦";position:absolute;top:0;color:var(--vino);font-size:18px;line-height:18px}
+.papel:before{left:2px}.papel:after{right:2px}
+#desdeCarta{margin:18px auto 0;width:min(100%,21rem)}
+#carta .papel{text-align:left;transform:rotate(-.8deg)}
+#carta p{margin:14px 0 0;font-size:clamp(.99rem,4vw,1.12rem);text-wrap:pretty}
+.papel h2,.firma{color:var(--vino)}
+.firma,.papel .firma,#carta .firma{font:700 clamp(1.65rem,7.6vw,2.2rem)/1.08 Firma,cursive;margin-top:18px}
+#premio .hero{margin:9px auto 6px}
+#premio .hero svg{width:min(74%,25svh,224px)}
+#premio h2{margin-bottom:19px}
+#premio .papel{max-width:24rem;margin:auto}
+.estado{display:flex;gap:7px;align-items:center;justify-content:center;letter-spacing:.15em;font-size:.8rem;text-transform:uppercase;color:#176247}
+.estado svg{width:19px}
+.valor{font:700 clamp(2.2rem,10.6vw,3.35rem)/1.18 Fraunces,Georgia,serif;color:var(--vino);letter-spacing:-.03em;margin:9px 0 12px;border-bottom:1px solid var(--linea);padding-bottom:12px}
+.mensaje{font-size:clamp(1rem,4.3vw,1.13rem)}
+#premio .firma{font-size:clamp(1.53rem,6.7vw,1.93rem)}
+#confeti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:2}
+#confeti i{position:absolute;height:9px;width:6px;top:-18px;animation:caer 2.3s linear both}
+@keyframes caer{0%{transform:translateY(-5vh) rotate(0)}85%{opacity:.9}100%{opacity:0;transform:translate(var(--deriva),109vh) rotate(600deg)}}
+@keyframes llega{from{opacity:0;transform:translateY(9px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes impaciente{0%,76%,93%,100%{transform:translateY(0) rotate(0)}80%,88%{transform:translateY(-2px) rotate(3deg)}84%{transform:translateY(-3px) rotate(-4deg)}}
+@keyframes brillo{0%,100%{opacity:.45}42%{opacity:1}}
+section:not([hidden]){animation:llega .34s ease-out}
+@media(max-height:660px){main{padding:15px 0}.sello{width:36px;margin-bottom:5px}.hero{margin:9px auto}.hero svg{width:min(66%,25svh)}.accion{min-height:50px}.volver{margin-top:8px}#premio h2{margin-bottom:12px}#premio .hero svg{width:19svh}.papel{padding:21px}.elegir{margin-top:19px}}
+@media(max-height:470px){.sello,.hero{display:none}#premio h2,h1{margin-top:15px}#clave,#carta{margin-top:18px}.estrellas{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}#confeti{display:none}}
+</style>
+</head>
+<body>
+<div class="sky" aria-hidden="true"><svg id="snow" xmlns="http://www.w3.org/2000/svg"></svg>
+<svg class="forest" viewBox="0 0 1440 240" preserveAspectRatio="none">
+<defs><path id="pino" d="M0 0l-13 34 6-3-15 26 9-4-18 34 14-5-27 44 17-6-28 49 25-6-33 51h126l-33-51 25 6-28-49 17 6-27-44 14 5-18-34 9 4-15-26 6 3Z"/></defs>
+<g fill="#0c3135"><path d="M0 150Q244 81 599 185T1440 100V240H0Z"/><use href="#pino" transform="translate(190 44) scale(.62)"/><use href="#pino" transform="translate(277 73) scale(.44)"/><use href="#pino" transform="translate(420 119) scale(.32)"/><use href="#pino" transform="translate(1290 49) scale(.69)"/><use href="#pino" transform="translate(1224 105) scale(.55)"/><use href="#pino" transform="translate(1077 142) scale(.33)"/></g>
+<g fill="#08232b"><path d="M0 165Q195 139 407 195T836 200T1440 135V240H0Z"/><use href="#pino" transform="translate(28 0)"/><use href="#pino" transform="translate(125 36) scale(.8)"/><use href="#pino" transform="translate(245 108) scale(.58)"/><use href="#pino" transform="translate(307 130) scale(.42)"/><use href="#pino" transform="translate(1170 86) scale(.53)"/><use href="#pino" transform="translate(1327 36) scale(.76)"/><use href="#pino" transform="translate(1420 0)"/></g>
+</svg></div>
+<main>
+<header><img src="sello.svg" class="sello" width="56" height="56" alt=""><div class="correo">Correo del Polo Norte</div></header>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs>
+<symbol id="estrella" viewBox="0 0 18 18"><path fill="currentColor" d="M8 0h2v2h1v3h2v1h5v2h-2v2h-2v2h1v4h-2v-1h-2v-1H7v1H5v1H3v-4h1v-2H2V8H0V6h5V5h2V2h1Z"/></symbol>
+<g id="caja"><path fill="#071f28" d="M32 31h36v24H32z"/><path fill="#be263c" d="M34 32h32v21H34z"/><path fill="#ef444c" d="M34 37h23v14H34z"/><path fill="#fe7666" d="M35 38h2v10h-2z"/><path fill="#8e1f39" d="M34 32h32v5H34zM60 37h6v16h-6z"/><path fill="#e79128" d="M46 33h8v20h-8z"/><path fill="#ffcb51" d="M46 37h6v16h-6z"/><path fill="#fff397" d="M47 37h2v13h-2z"/></g>
+<g id="brillos"><path fill="#ffe097" d="M15 24h2v4h4v2h-4v4h-2v-4h-4v-2h4zM74 7h2v3h3v2h-3v3h-2v-3h-3v-2h3z"/><path fill="#fff4c2" d="M21 11h2v2h2v2h-2v2h-2v-2h-2v-2h2zM80 32h2v3h3v2h-3v3h-2v-3h-3v-2h3zM24 42h2v2h2v2h-2v2h-2v-2h-2v-2h2z"/><path fill="#54ded0" d="M74 44h3v3h-3zM24 31h2v2h-2zM67 14h2v2h-2zM34 5h2v2h-2zM84 21h3v3h-3z"/></g>
+</defs></svg>
+<section id="menu" aria-label="Menú del regalo">
+<div class="hero" aria-hidden="true"><svg viewBox="0 0 100 60" shape-rendering="crispEdges">
+<use href="#brillos"/><path fill="#06232b" opacity=".54" d="M27 53h46v3H27zM35 56h30v1H35z"/><use href="#caja"/>
+<g id="tapa">
+<path fill="#7d4222" d="M33 12h3V9h9v3h3v3h4v-3h3V9h9v3h3v9h-3v4H36v-4h-3z"/>
+<path fill="#eb942e" d="M35 13h2v-2h7v2h3v4h6v-4h3v-2h7v2h2v7h-3v3H38v-3h-3z"/>
+<path fill="#ffce4d" d="M35 13h2v-2h7v2h3v5h-3v-3h-6v5h-3zM53 13h3v-2h7v2h2v6h-3v-4h-6v4h-3zM46 17h8v7h-8z"/>
+<path fill="#103739" d="M39 15h4v2h2v3h-4v-2h-2zM57 15h4v3h-2v2h-4v-3h2z"/>
+<path fill="#fff0a0" d="M37 11h6v2h-6zM56 11h6v2h-6zM47 17h5v2h-5z"/>
+<path fill="#071e2b" d="M29 23h42v12H29z"/><path fill="#f54a52" d="M31 25h38v8H31z"/>
+<path fill="#ff8977" d="M32 25h27v2H32z"/><path fill="#bd2137" d="M60 25h9v8h-9zM31 31h29v2H31z"/>
+<path fill="#f5a430" d="M45 25h10v8H45z"/><path fill="#ffda62" d="M45 25h8v6h-8z"/><path fill="#fff5b3" d="M46 25h3v6h-3z"/>
+</g></svg></div>
+<h1 tabindex="-1">¡Hola, Emma!</h1>
+<p id="invitacion">¡Sacaste hasta el último tornillo!<br>Te guardé una sorpresa en la cajita.</p>
+<div class="elegir">
+<button class="accion" id="ingresar"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><circle cx="7.8" cy="15.6" r="5.2"/><path d="M11.5 12L21 2.5M16 7.5l3.8 3.8M19 4.5l3 3M6 17.5l.5-.5"/></svg><span>Canjear código</span></button>
+<button class="accion secundaria" id="leer"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M3 6l9 7 9-7"/></svg>Leer mi carta</button>
+</div>
+<noscript>Activa JavaScript para abrir tu sorpresa.</noscript>
+</section>
+<section id="carta" hidden aria-label="Carta del Viejito Pascuero">
+<div class="papel">
+<h2 tabindex="-1">Querida Emma,</h2>
+<p>Tu primo me pidió que contara cuántos tornillos sacaste. Iba en el treinta y dos cuando un reno estornudó… ¡y perdí la cuenta!</p>
+<p>Encontraste las dos llaves y ganaste las tres estrellas. ¡Qué buena detective!</p>
+<p>Dale vuelta a la tarjeta de la cajita. Los seis números que dejé ahí son para ti.</p>
+<p class="firma">El Viejito Pascuero</p>
+</div>
+<button class="accion" id="desdeCarta">Canjear código</button>
+<button class="volver">Volver al menú</button>
+</section>
+<section id="clave" hidden aria-labelledby="titCodigo">
+<div class="estrellas" aria-hidden="true"><svg viewBox="0 0 18 18"><use href="#estrella"/></svg><svg viewBox="0 0 18 18"><use href="#estrella"/></svg><svg viewBox="0 0 18 18"><use href="#estrella"/></svg></div>
+<h2 tabindex="-1" id="titCodigo">Tu código secreto</h2>
+<p id="ayuda" class="instruccion">Da vuelta la tarjeta de la cajita y escribe los seis números que hay atrás.</p>
+<form autocomplete="off" novalidate>
+<label for="numero">Código del Polo Norte</label>
+<input type="text" id="numero" inputmode="numeric" autocomplete="off" spellcheck="false" autocorrect="off" maxlength="12" placeholder="••• •••" enterkeyhint="done" aria-describedby="ayuda aviso">
+<p id="aviso" role="status" aria-live="polite"></p>
+<button class="accion" type="submit">Canjear</button>
+</form>
+<button class="volver">Volver al menú</button>
+</section>
+<section id="premio" hidden aria-labelledby="listo">
+<div class="hero" aria-hidden="true"><svg viewBox="0 0 100 64" shape-rendering="crispEdges">
+<use href="#brillos"/><path fill="#ffdf7f" d="M31 21h3v4h3v3h-4v-3h-2zM66 21h3v4h-2v3h-4v-3h3z"/>
+<path fill="#ffe499" d="M30 37h40v5H30z"/><use href="#caja" y="6"/>
+<use href="#estrella" x="34" y="1" width="32" height="32" color="#ef9728"/>
+<use href="#estrella" x="35" y="1" width="30" height="30" color="#ffda54"/>
+<path d="M44 15h4v-4h2V8h-2v3h-2v2h-5v2z" fill="#fff9ca"/>
+</svg></div>
+<h2 tabindex="-1" id="listo">¡Listo, Emma!</h2>
+<div class="papel" role="status">
+<p class="estado"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="currentColor"/><path stroke="#fffbe7" stroke-width="2.3" fill="none" d="m5 10 3.5 3.5L15.5 6"/></svg>Vale canjeado</p>
+<p class="valor">400 Robux</p>
+<p class="mensaje">¡Tu regalo va en camino! En un ratito, revisa tu saldo en Roblox.</p>
+<p class="firma">¡Feliz Navidad!<br>El Viejito Pascuero</p>
+</div>
+<button class="volver">Volver al menú</button>
+</section>
+</main>
+<div id="confeti" aria-hidden="true"></div>
+<script>
+const sky=document.querySelector('#snow');
+let seed=28;
+function r(){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}
+for(let i=0;i<154;i++){
+ const s=document.createElementNS('http://www.w3.org/2000/svg',i%11?'circle':'path');
+ const x=r()*100,y=r()*95;
+ if(i%11){s.setAttribute('r',String(.48+1.1*r()));s.setAttribute('cx',x+'%');s.setAttribute('cy',y+'%')}
+ else{s.setAttribute('d','M0 -6L1 -1 4 0 1 1 0 6 -1 1 -4 0 -1 -1Z');s.style.transform='translate('+x+'%,'+y+'%)'}
+ s.setAttribute('fill',i%11?'#e5f7ff':'#ffe4a5');s.style.opacity=String(.16+r()*.66);sky.append(s)
+}
+const buscar = selector => document.querySelector(selector);
+const entrada=buscar('#numero'), aviso=buscar('#aviso');
+let abierto=false;
+function ver(id){
+  for(const seccion of document.querySelectorAll('main section'))seccion.hidden=seccion.id!==id;
+  window.scrollTo(0,0);
+  buscar('#'+id+' [tabindex]').focus({preventScroll:true});
+}
+function empezar(){
+  if(abierto){ver('premio');return}
+  aviso.textContent='';
+  entrada.removeAttribute('aria-invalid');
+  ver('clave');
+}
+buscar('#ingresar').onclick=buscar('#desdeCarta').onclick=empezar;
+buscar('#leer').onclick=()=>ver('carta');
+for(const boton of document.querySelectorAll('button.volver'))boton.onclick=()=>ver('menu');
+entrada.oninput=()=>{
+  entrada.removeAttribute('aria-invalid');aviso.textContent='';
+};
+function error(texto){
+  aviso.textContent=texto;
+  entrada.setAttribute('aria-invalid','true');
+  entrada.focus();entrada.select();
+}
+function fiesta(){
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const zona=buscar('#confeti');
+  for(let i=0;i<62;i++){
+    const pedazo=document.createElement('i');
+    pedazo.style.cssText='left:'+r()*100+'%;--deriva:'+(r()*34-17)+'vw;background:'+['#ffca58','#78e7cb','#fa6a5d','#ffedba'][i%4]+';animation-delay:'+r()*.85+'s;animation-duration:'+(1.7+r()*1.55)+'s';
+    zona.append(pedazo);
+  }
+  setTimeout(()=>zona.replaceChildren(),4400);
+}
+function abrirRegalo(){
+  abierto=true;entrada.value='';
+  buscar('#ingresar span').textContent=buscar('#desdeCarta').textContent='Ver mi regalo';
+  buscar('#invitacion').textContent='¡Misión cumplida! Tu vale ya está canjeado.';
+  ver('premio');fiesta();
+}
+// Esta página solo revela un vale familiar. La entrega se hace por separado.
+// No se piden datos de una cuenta ni se transmite el código.
+buscar('form').onsubmit=async evento=>{
+  evento.preventDefault();
+  const numeros=entrada.value.replace(/[\s-]/g,'');
+  if(!/^[0-9]{6}$/.test(numeros)){error('Escribe los seis números del reverso de la tarjeta.');return}
+  const envio=buscar('form button');
+  if(abierto||envio.disabled)return;
+  envio.disabled=true;
+  try{
+    const valido=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode('taller-estrella/'+numeros))),n=>n.toString(16).padStart(2,'0')).join('')==='1781de77b39e7e305fc9c17cef7acab5d88ab02327dd3eae5b3e28db42f2b8b7';
+    if(buscar('#clave').hidden||entrada.value.replace(/[\s-]/g,'')!==numeros)return;
+    if(!valido){error('Ese código no coincide. Mira la tarjeta y prueba otra vez.');return}
+    abrirRegalo();
+  }catch{error('Vuelve a abrir el QR de la tarjeta para intentarlo otra vez.')}
+  finally{envio.disabled=false}
+};
+</script>
+</body>
+</html>
